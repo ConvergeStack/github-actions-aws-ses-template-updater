@@ -21,7 +21,7 @@
   },
   "dependencies": {
     "@actions/core": "^1.10.0",
-    "@aws-sdk/client-ses": "^3.363.0",
+    "@aws-sdk/client-ses": "^3.965.0",
     "html-minifier": "^4.0.0"
   }
 }
